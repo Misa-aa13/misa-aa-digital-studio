@@ -911,3 +911,81 @@ header {
     transform: translateY(-5px);
     box-shadow: 0 15px 35px rgba(23, 43, 66, 0.10);
 }
+/* Botón hamburguesa */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #172B42;
+}
+
+/* Menú móvil */
+@media (max-width: 768px) {
+
+    #navbar {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 2;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        order: 4;
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .contact-button {
+        display: none;
+    }
+
+    .language-toggle {
+        order: 3;
+    }
+}
+@media (max-width: 768px) {
+
+    #navbar {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 6%;
+        gap: 0;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    .menu-toggle {
+        margin-left: auto;
+        order: 2;
+    }
+
+    .language-toggle {
+        order: 3;
+        margin-left: 15px;
+    }
+
+    .nav-links {
+        order: 4;
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+}
