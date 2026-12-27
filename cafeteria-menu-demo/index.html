@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Nube: café, desayunos y momentos para disfrutar.">
+  <title>Café Nube | Un momento para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#inicio"><span class="brand-mark">☁</span> café nube<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="#menu" data-es="Menú" data-en="Menu">Menú</a>
+      <a href="#nosotros" data-es="Nosotros" data-en="About">Nosotros</a>
+      <a href="#visitanos" data-es="Visítanos" data-en="Visit us">Visítanos</a>
+      <button class="lang-btn" id="langToggle">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow" data-es="CAFÉ · DESAYUNO · BUENOS MOMENTOS" data-en="COFFEE · BREAKFAST · GOOD MOMENTS">CAFÉ · DESAYUNO · BUENOS MOMENTOS</span>
+        <h1 data-es="Haz una pausa.<br><em>Disfruta el momento.</em>" data-en="Take a pause.<br><em>Enjoy the moment.</em>">Haz una pausa.<br><em>Disfruta el momento.</em></h1>
+        <p data-es="Café recién hecho, sabores que reconfortan y un espacio para volver a disfrutar de lo sencillo." data-en="Freshly brewed coffee, comforting flavors and a place to enjoy the simple things again.">Café recién hecho, sabores que reconfortan y un espacio para volver a disfrutar de lo sencillo.</p>
+        <a class="button button-dark" href="#menu" data-es="EXPLORAR MENÚ ↓" data-en="EXPLORE MENU ↓">EXPLORAR MENÚ ↓</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=85" alt="Taza de café en una mesa de cafetería">
+        <div class="image-note"><span>☕</span><div><strong>Hecho con calma</strong><small>Servido con cariño</small></div></div>
+      </div>
+    </section>
+
+    <section class="intro" id="nosotros">
+      <span class="eyebrow" data-es="UN RINCÓN PARA DISFRUTAR" data-en="A CORNER TO ENJOY">UN RINCÓN PARA DISFRUTAR</span>
+      <h2 data-es="Pequeños momentos,<br>grandes <em>sabores.</em>" data-en="Small moments,<br>big <em>flavors.</em>">Pequeños momentos,<br>grandes <em>sabores.</em></h2>
+      <p data-es="En Café Nube creemos que los mejores días también empiezan con algo sencillo: una buena taza, algo rico y tiempo para ti." data-en="At Café Nube, we believe the best days can start with something simple: a good cup, something delicious and time for yourself.">En Café Nube creemos que los mejores días también empiezan con algo sencillo: una buena taza, algo rico y tiempo para ti.</p>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-es="PREPARADO AL MOMENTO" data-en="MADE TO ORDER">PREPARADO AL MOMENTO</span><h2 data-es="Nuestro <em>menú.</em>" data-en="Our <em>menu.</em>">Nuestro <em>menú.</em></h2></div>
+        <p data-es="Una selección de favoritos para acompañar tu día." data-en="A selection of favorites to brighten your day.">Una selección de favoritos para acompañar tu día.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="Café latte">
+          <div class="menu-card-body"><div class="item-line"><h3>Latte</h3><strong>$55</strong></div><p data-es="Espresso doble con leche cremosa." data-en="Double espresso with creamy milk.">Espresso doble con leche cremosa.</p><span class="item-tag" data-es="FAVORITO" data-en="FAVORITE">FAVORITO</span></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="Capuchino">
+          <div class="menu-card-body"><div class="item-line"><h3>Cappuccino</h3><strong>$58</strong></div><p data-es="Espresso, leche vaporizada y espuma." data-en="Espresso, steamed milk and foam.">Espresso, leche vaporizada y espuma.</p><span class="item-tag">CLÁSICO</span></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Croissant recién horneado">
+          <div class="menu-card-body"><div class="item-line"><h3>Croissant</h3><strong>$48</strong></div><p data-es="Hojaldre dorado, ligero y crujiente." data-en="Golden, light and flaky pastry.">Hojaldre dorado, ligero y crujiente.</p><span class="item-tag">RECIÉN HORNEADO</span></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=85" alt="Toast de aguacate">
+          <div class="menu-card-body"><div class="item-line"><h3>Toast de aguacate</h3><strong>$89</strong></div><p data-es="Pan artesanal, aguacate y un toque de limón." data-en="Artisan bread, avocado and a touch of lime.">Pan artesanal, aguacate y un toque de limón.</p><span class="item-tag">BRUNCH</span></div>
+        </article>
+      </div>
+      <p class="menu-disclaimer" data-es="Precios e ingredientes ilustrativos para esta demostración." data-en="Illustrative prices and ingredients for this demo.">Precios e ingredientes ilustrativos para esta demostración.</p>
+    </section>
+
+    <section class="quote">
+      <span>“</span>
+      <p data-es="A veces, todo lo que necesitas es un buen café y un momento sin prisa." data-en="Sometimes, all you need is a good coffee and an unhurried moment.">A veces, todo lo que necesitas es un buen café y un momento sin prisa.</p>
+    </section>
+
+    <section class="visit" id="visitanos">
+      <div class="visit-image"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85" alt="Interior acogedor de una cafetería"></div>
+      <div class="visit-copy">
+        <span class="eyebrow" data-es="TE ESPERAMOS" data-en="WE'LL BE WAITING">TE ESPERAMOS</span>
+        <h2 data-es="Tu próxima pausa<br>está <em>aquí.</em>" data-en="Your next break<br>is <em>here.</em>">Tu próxima pausa<br>está <em>aquí.</em></h2>
+        <p class="visit-detail"><strong data-es="Horario" data-en="Hours">Horario</strong><br><span data-es="Lun–Sáb · 8:00 a 20:00" data-en="Mon–Sat · 8:00 AM to 8:00 PM">Lun–Sáb · 8:00 a 20:00</span></p>
+        <p class="visit-detail"><strong data-es="Ubicación" data-en="Location">Ubicación</strong><br><span data-es="Dirección de ejemplo, Ciudad de México" data-en="Sample address, Mexico City">Dirección de ejemplo, Ciudad de México</span></p>
+        <a class="button button-dark" href="https://wa.me/5210000000000?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20de%20Caf%C3%A9%20Nube" target="_blank" rel="noopener" data-es="CONTACTAR POR WHATSAPP ↗" data-en="CONTACT ON WHATSAPP ↗">CONTACTAR POR WHATSAPP ↗</a>
+        <small class="demo-note" data-es="Contacto de demostración: reemplazar por el número real del negocio." data-en="Demo contact: replace with the business's real number.">Contacto de demostración: reemplazar por el número real del negocio.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#inicio"><span class="brand-mark">☁</span> café nube<span class="brand-dot">.</span></a>
+    <p data-es="Un momento para ti." data-en="A moment for you.">Un momento para ti.</p>
+    <span>© 2026 Café Nube · <span data-es="Proyecto de demostración" data-en="Demo project">Proyecto de demostración</span></span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
